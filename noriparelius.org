@@ -2743,6 +2743,20 @@ PS: [[https://naomialderman.substack.com/p/couch-to-5k-for-reading-week-2][Naomi
 
 /The image is The Path to the Moon by William T. Horton. Public domain./
 
+** TODO The Strangers
+:PROPERTIES:
+:EXPORT_FILE_NAME: strangers
+:EXPORT_FEATURED_IMAGE: /img/featured_transformation.webp
+:EXPORT_FEATURED_ALT: A drawing of a winding path up a sharp mountain that seems to end at the moon.
+:EXPORT_DATE: 2026-09-06
+:EXPORT_LAYOUT: post
+:DESCRIPTION: Information was not the bottleneck. For information to have any effect on me, it has to live in me, merge with me, become mine. What I was looking for was an internal shift, a realisation, a change. But I was looking in all the wrong places. 
+:END:
+
+When I was a child, there was a show on Hungarian TV that I would sometimes watch. My sister, as I found out when we were adults, hated it, because she didn't understand what was going on. I loved it for that exact same reason.
+
+The show featured ad trippy intro with kids' drawings of various things that both fly and don't fly, flying across the sky to the beat of strange music. Then something like a parachute with a box attached stuttered its way across the screen, and suddenly children were emerging from underneath a large white fabric into a film studio covered in black matte fabrics, where the walls seemed to be far away and sounds were getting swallowed by the darkness. The children brought drawings, which were then cut up to tell difficult-to-follow stories. 
+
 * Alphabet Superset :fiction:alphabet__superset:
 :PROPERTIES:
 :EXPORT_SECTION: alphabet-superset
