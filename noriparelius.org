@@ -2745,17 +2745,25 @@ PS: [[https://naomialderman.substack.com/p/couch-to-5k-for-reading-week-2][Naomi
 
 ** TODO The Strangers
 :PROPERTIES:
-:EXPORT_FILE_NAME: strangers
-:EXPORT_FEATURED_IMAGE: /img/featured_transformation.webp
-:EXPORT_FEATURED_ALT: A drawing of a winding path up a sharp mountain that seems to end at the moon.
-:EXPORT_DATE: 2026-09-06
+:EXPORT_FILE_NAME: naomi-alderman-the-strangers
+:EXPORT_FEATURED_IMAGE: /img/featured_the-strangers.webp
+:EXPORT_FEATURED_ALT: Cover of Naomi Alderman's The Strangers
+:EXPORT_DATE: 2026-12-
 :EXPORT_LAYOUT: post
-:DESCRIPTION: Information was not the bottleneck. For information to have any effect on me, it has to live in me, merge with me, become mine. What I was looking for was an internal shift, a realisation, a change. But I was looking in all the wrong places. 
+:DESCRIPTION: 
 :END:
 
 When I was a child, there was a show on Hungarian TV that I would sometimes watch. My sister, as I found out when we were adults, hated it, because she didn't understand what was going on. I loved it for that exact same reason.
 
-The show featured ad trippy intro with kids' drawings of various things that both fly and don't fly, flying across the sky to the beat of strange music. Then something like a parachute with a box attached stuttered its way across the screen, and suddenly children were emerging from underneath a large white fabric into a film studio covered in black matte fabrics, where the walls seemed to be far away and sounds were getting swallowed by the darkness. The children brought drawings, which were then cut up to tell difficult-to-follow stories. 
+The show featured a trippy intro with kids' drawings of various things that both fly and don't fly, flying across the sky to the beat of strange music. Then something like a parachute with a box attached stuttered its way across the screen, and suddenly children were emerging from underneath a large white fabric into a film studio covered in black matte fabrics, where the walls seemed to be far away and sounds were getting swallowed by the darkness. The children brought drawings, which were then cut up to tell difficult-to-follow stories. It didn't help that they were using vocabulary that was very often beyond my Hungarian. It was strange. It was magical. It felt like seeing a part of something bigger, like there was another world -- fully-fleshed, intricate and fascinating -- just somewhere right behind the edges. It's like getting a peek behind the curtain before the theatre starts.
+
+I still love that feeling. And The Strangers brought it up. The Strangers is a strange beast of a novel/memoir about strange beings and the strangeness of life that we usually really notice only at its edges. The book is part soft sci-fi -- exploring the story of strange new animals (mimmoths) suddenly appearing in Britain, and part autobiography -- telling the story of the narrator/author dealing with the loss of her mother and far too many pregnancies. 
+
+The two parts intertwine, lightly tapping each other on the shoulder here and there. The real-life storyline is raw, honest, and realistic, but it also seems to have its reality fraying at the edges in its meeting with endings, grief and all the realities that could have been. On the other hand, the fantastical arrival of mimmoths -- these strange, intelligent, adorable, magical beings -- is described in a way that makes it feel thoroughly believable and almost mundane -- what with the twitter wars, internet conspiracies that change weekly, and populist politicians trying to use it to score some points. Daily life continues as it always does and the mimmoths quickly become a normal part of it.
+
+The book felt so personal, so private, that if it hadn't been for the mimmoths, I might not have finished it. I sometimes felt like I was looking over Naomi Alderman's shoulder and reading her diary. It felt that personal. But the mimmoth storyline had me hooked and kept reminding me that I was not, indeed, looking over her shoulder and reading something I shouldn't. Instead, it felt like a gift. 
+
+The book thoroughly erases the line between reality and fantasy, between ordinary and extraordinary, showing one inside the other. The tragedies of real life took on a shade of the supernatural, while the fantastical was melting into the mundane. The feeling I am left with at the end, is that same one I had when I would watch the drawings of those kids come into life in a boundless black room -- a feeling of peeking behind the curtain of a world that is more magical than I give it credit for in my day-to-day life. And I don't mean the novel's world. I mean mine, even without any mimmoths in it. 
 
 * Alphabet Superset :fiction:alphabet__superset:
 :PROPERTIES:
