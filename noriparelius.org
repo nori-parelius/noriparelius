@@ -2710,7 +2710,7 @@ One thing I was incredibly curious about, was how the book would end. How could 
 I'm not going to spoil the ending of this 20-year old book for you. It wasn't one I expected, but it was /so/ beautiful. The ending was satisfying, and it had a slight taste of eucatastrophe (it's like the opposite of catastrophe -- a sudden turn of events, but a good one). I feel like a good eucatastrophe is hard to pull off, because it can feel like deus ex machina. But this one was so very earned. I closed the book and found myself in the real world that was suddenly much more magical than I have left it before I dove into this enchanting story. In that, it reminded me of Piranesi -- her second novel -- much, much shorter, very different, but just as perfect and magical. 
 
 Susanna Clarke is a master storyteller, and Jonathan Strange & Mr Norrell is well worth the read. 
-** You can't be transformed by a summary :reading:personal__growth:note__taking:zettelkasten:mental_health:
+** You can't be transformed by a summary :reading:personal__growth:note__taking:zettelkasten:mental__health:
 :PROPERTIES:
 :EXPORT_FILE_NAME: transformed-summary
 :EXPORT_FEATURED_IMAGE: /img/featured_transformation.webp
@@ -2743,27 +2743,31 @@ PS: [[https://naomialderman.substack.com/p/couch-to-5k-for-reading-week-2][Naomi
 
 /The image is The Path to the Moon by William T. Horton. Public domain./
 
-** TODO The Strangers
+** Peeking behind the curtain: Naomi Alderman's The Strangers        :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: naomi-alderman-the-strangers
 :EXPORT_FEATURED_IMAGE: /img/featured_the-strangers.webp
 :EXPORT_FEATURED_ALT: Cover of Naomi Alderman's The Strangers
-:EXPORT_DATE: 2026-12-
+:EXPORT_DATE: 2026-12-16
 :EXPORT_LAYOUT: post
 :DESCRIPTION: 
 :END:
 
-When I was a child, there was a show on Hungarian TV that I would sometimes watch. My sister, as I found out when we were adults, hated it, because she didn't understand what was going on. I loved it for that exact same reason.
+/The Strangers/ by Naomi Alderman is a strange beast of a novel/memoir about strange beings and the strangeness of life that we usually really notice, not so strangely, only at its edges. The book is part soft sci-fi -- exploring the story of strange new animals (mimmoths) suddenly appearing in Britain, and part autobiography -- telling the story of the narrator/author dealing with the loss of her mother and the loss of many pregnancies. 
+
+The story of mimmoths is absolutely delightful. They are small furry mammals with little elephant-like trunks -- mini mammoths = mimmoths. They come seemingly from nowhere and are soon everywhere, going about their business with purpose, virtually impossible to catch, performing strange, choreographed dances, and behaving in distinctly non-animal ways. They are accompanied by fungi that have never been seen before, from microscopic to huge, with properties that are best described as magical. (I always felt like there was something alien about mushrooms! I guess Naomi Alderman sees it too.)
+
+The real-life memoir storyline is raw, honest and heavy. It felt so personal, so private, that if it hadn't been for the mimmoths, I might not have finished it. I sometimes felt like I was looking over Naomi Alderman's shoulder and reading her diary. But the mimmoth storyline had me hooked and kept reminding me that I was not, indeed, looking over her shoulder and reading something I shouldn't. Instead, it felt like a gift given from a very difficult place, like shining a light on a difficult and dark path that none of us can avoid sooner or later.
+
+The two storylines intertwine, lightly tapping each other on the shoulder here and there. The memoir was giving mimmoths a seal of reality; I had to keep reminding myself that they were, indeed, fictional. They blended in seamlessly, life continuing with them in it as it always does. Their story is described in a way that makes it feel thoroughly believable and almost mundane -- what with the twitter wars, internet conspiracies that change weekly, and populist politicians trying to use it to score some points. The real-life storyline is realistic, but it also seems to have its reality fraying at the edges in its meeting with endings, grief and all the realities that could have been, if only.
+
+Reality and fantasy blend into each other -- it's my favourite kind of story.
+
+When I was a child, there was a show on Hungarian TV ([[https://mediaklikk.hu/musor/egbolpottyant-mesek/][Égbőlpottyant mesék]]) that I would sometimes watch. My sister, as I found out when we were adults, hated it, because she didn't understand what was going on. I loved it for that exact same reason.
 
 The show featured a trippy intro with kids' drawings of various things that both fly and don't fly, flying across the sky to the beat of strange music. Then something like a parachute with a box attached stuttered its way across the screen, and suddenly children were emerging from underneath a large white fabric into a film studio covered in black matte fabrics, where the walls seemed to be far away and sounds were getting swallowed by the darkness. The children brought drawings, which were then cut up to tell difficult-to-follow stories. It didn't help that they were using vocabulary that was very often beyond my Hungarian. It was strange. It was magical. It felt like seeing a part of something bigger, like there was another world -- fully-fleshed, intricate and fascinating -- just somewhere right behind the edges. It's like getting a peek behind the curtain before the theatre starts.
 
-I still love that feeling. And The Strangers brought it up. The Strangers is a strange beast of a novel/memoir about strange beings and the strangeness of life that we usually really notice only at its edges. The book is part soft sci-fi -- exploring the story of strange new animals (mimmoths) suddenly appearing in Britain, and part autobiography -- telling the story of the narrator/author dealing with the loss of her mother and far too many pregnancies. 
-
-The two parts intertwine, lightly tapping each other on the shoulder here and there. The real-life storyline is raw, honest, and realistic, but it also seems to have its reality fraying at the edges in its meeting with endings, grief and all the realities that could have been. On the other hand, the fantastical arrival of mimmoths -- these strange, intelligent, adorable, magical beings -- is described in a way that makes it feel thoroughly believable and almost mundane -- what with the twitter wars, internet conspiracies that change weekly, and populist politicians trying to use it to score some points. Daily life continues as it always does and the mimmoths quickly become a normal part of it.
-
-The book felt so personal, so private, that if it hadn't been for the mimmoths, I might not have finished it. I sometimes felt like I was looking over Naomi Alderman's shoulder and reading her diary. It felt that personal. But the mimmoth storyline had me hooked and kept reminding me that I was not, indeed, looking over her shoulder and reading something I shouldn't. Instead, it felt like a gift. 
-
-The book thoroughly erases the line between reality and fantasy, between ordinary and extraordinary, showing one inside the other. The tragedies of real life took on a shade of the supernatural, while the fantastical was melting into the mundane. The feeling I am left with at the end, is that same one I had when I would watch the drawings of those kids come into life in a boundless black room -- a feeling of peeking behind the curtain of a world that is more magical than I give it credit for in my day-to-day life. And I don't mean the novel's world. I mean mine, even without any mimmoths in it. 
+I still love that feeling. And The Strangers evoked it. The book thoroughly erases the line between reality and fantasy, between ordinary and extraordinary, showing one inside the other. The tragedies of real life took on a shade of the supernatural, while the fantastical was melting into the mundane. The feeling I am left with at the end, is that same one I had when I would watch the drawings of those kids come into life in a boundless black room -- a feeling of peeking behind the curtain of a world that is more magical than I give it credit for in my day-to-day life. And I don't mean the novel's world. I mean mine, even without any mimmoths in it. 
 
 * Alphabet Superset :fiction:alphabet__superset:
 :PROPERTIES:
