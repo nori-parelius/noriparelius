@@ -2747,7 +2747,7 @@ PS: [[https://naomialderman.substack.com/p/couch-to-5k-for-reading-week-2][Naomi
 :PROPERTIES:
 :EXPORT_FILE_NAME: naomi-alderman-the-strangers
 :EXPORT_FEATURED_IMAGE: /img/featured_the-strangers.webp
-:EXPORT_FEATURED_ALT: Cover of Naomi Alderman's The Strangers
+:EXPORT_FEATURED_ALT: Cover of Naomi Alderman's The Strangers. A drawing of houses and people walking around in the top half, the bottom half showing branching green strands that spread in the soil below the humans above.
 :EXPORT_DATE: 2026-12-16
 :EXPORT_LAYOUT: post
 :DESCRIPTION: The Strangers by Naomi Alderman is a strange beast of a novel/memoir about strange beings and the strangeness of life that we usually really notice, not so strangely, only at its edges. The book is part soft sci-fi -- exploring the story of strange new animals (mimmoths) suddenly appearing in Britain, and part autobiography -- telling the story of the narrator/author dealing with the loss of her mother and the loss of many pregnancies.
